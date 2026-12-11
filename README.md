@@ -178,7 +178,7 @@ Most consulting jobs for mathematicians are already gone. I put this among the p
 </li>
 <li>
 <p align="justify">
-At least in the US, we are seeing for the first time many mathematicians and theoretical physicists hired by Big Tech companies to work on fundamental science or in jobs that require a strong theoretical background. We should welcome these new job opportunities. I strongly suggest that PhDs keep an eye on the <a href="https://openai.com/residency/">OpenAI Residency</a>, which periodically opens well-paid, six-month research positions that can lead to full-time jobs.
+At least in the US, we are seeing for the first time many mathematicians and theoretical physicists hired by Big Tech companies to work on fundamental science or in jobs that require a strong theoretical background. We should welcome these new job opportunities. I strongly suggest that PhDs keep an eye on the <a href="https://openai.com/residency/">OpenAI Residency</a> and the <a href="https://alignment.anthropic.com/2025/anthropic-fellows-program-2026/">Anthropic Fellows Program</a>. The OpenAI Residency periodically opens well-paid, six-month research positions that can lead to full-time jobs.
 </p>
 </li>
 <li>
@@ -243,7 +243,7 @@ Students will be even more hesitant to enroll in mathematics programs;
   </li>
   <li>
     <p align="justify">
-      All mathematicians can now code and discover things by coding.
+      All mathematicians can now code and discover things by coding, exploring datasets, and analyzing them with professional data analysis tools.
     </p>
   </li>
 <li>
